@@ -100,7 +100,11 @@ Verify mutation with refresh (validateToken).
             * find the refresh token from it, exchange it with an idToken using Firebase Auth REST API
             * store the data back in Firestore
             * return success
-* Logout (logout mutation)
+
+### Logout 
+
+Logout mutation.
+
   * The frontend sends a logout request providing a token
   * The token must be valid, otherwise the logout is rejected (401)
   * User Id and email is decoded from the token
