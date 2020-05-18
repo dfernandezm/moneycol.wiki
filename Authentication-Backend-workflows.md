@@ -112,3 +112,12 @@ Logout mutation.
   * The current idToken is locked out by storing it in Firestore collection ‘logged\_out\_tokens'
   * The user session is deleted from Firestore
   * signOut is called on Firebase Auth
+
+## References
+
+- Issues #185 and related
+- Links
+ -  Reauthentication: https://stackoverflow.com/questions/38233687/how-to-use-the-firebase-refreshtoken-to-reauthenticate
+ - Usage of async/await: https://stackoverflow.com/questions/56583184/what-is-the-best-way-to-use-async-await-inside-onauthstatechanged-of-firebase/56583572
+- Exchange refresh tokens with ID tokens: https://stackoverflow.com/questions/38233687/how-to-use-the-firebase-refreshtoken-to-reauthenticate, https://firebase.google.com/docs/reference/rest/auth/
+- Manage user sessions: https://firebase.google.com/docs/auth/admin/manage-sessions
