@@ -113,7 +113,7 @@ Logout mutation.
   * The user session is deleted from Firestore
   * signOut is called on Firebase Auth
 
-## References
+## References
 
 - Issues #185 and related
 - Links
