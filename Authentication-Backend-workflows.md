@@ -121,3 +121,4 @@ Logout mutation.
  - Usage of async/await: https://stackoverflow.com/questions/56583184/what-is-the-best-way-to-use-async-await-inside-onauthstatechanged-of-firebase/56583572
 - Exchange refresh tokens with ID tokens: https://stackoverflow.com/questions/38233687/how-to-use-the-firebase-refreshtoken-to-reauthenticate, https://firebase.google.com/docs/reference/rest/auth/
 - Manage user sessions: https://firebase.google.com/docs/auth/admin/manage-sessions
+- Revoking refresh tokens: https://medium.com/@hiranya911/firebase-revoking-auth-tokens-with-admin-sdk-ac62c73bfdb0
