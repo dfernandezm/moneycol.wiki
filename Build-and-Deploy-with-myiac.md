@@ -1,6 +1,6 @@
 # Building and deploying services into GKE
 
-This should be done with cloudbuild on merges to `master`
+This should be done using a CloudBuild trigger on merges to `master` branch. For now the following commands need to be issued by hand whenever a build/deploy is required.
 
 ## GraphQL Server
 
