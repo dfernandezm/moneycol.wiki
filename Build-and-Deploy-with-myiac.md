@@ -36,3 +36,10 @@ $ myiac deploy
 ```
 ./myiac dockerBuild --project moneycol --app moneycolfrontend --buildPath ~/development/repos/moneycol/frontend --version 0.6.4 --commit b2e259
 ```
+
+### Deploy
+
+```
+./myiac deploy --project moneycol --env dev --app moneycolfrontend --properties image.tag=0.6.4-b2e259
+```
+
