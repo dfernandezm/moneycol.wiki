@@ -12,7 +12,7 @@ myiac dockerBuild --project moneycol --app moneycolserver --buildPath ~/developm
 
 ### Deploy
 
-## Collections API
+## Collections API
 
 ### Build
 
