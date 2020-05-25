@@ -11,6 +11,9 @@ myiac dockerBuild --project moneycol --app moneycolserver --buildPath ~/developm
 ```
 
 ### Deploy
+```
+myiac deploy --project moneycol --env dev --app moneycolserver --properties image.tag=0.6.4-b2e259
+```
 
 ## Collections API
 
