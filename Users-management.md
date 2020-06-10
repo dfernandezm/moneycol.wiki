@@ -1,4 +1,4 @@
-## Creation of users
+### Creation of users
 
 ```
 mutation signUp($userInput: SignUpUserInput!) {
@@ -23,7 +23,7 @@ mutation signUp($userInput: SignUpUserInput!) {
 }
 ```
 
-## Verify email
+### Verify email
 
 ```
 mutation verifyEmail($input: VerifyEmailInput!) {
@@ -43,7 +43,7 @@ mutation verifyEmail($input: VerifyEmailInput!) {
 }
 ```
 
-## Login
+### Login
 
 ```
 mutation login($email: String!, $password: String!) {
