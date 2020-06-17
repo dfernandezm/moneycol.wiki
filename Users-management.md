@@ -22,6 +22,33 @@ mutation signUp($userInput: SignUpUserInput!) {
 }
 }
 ```
+### Update profile
+
+```
+mutation updateUserProfile($input: UpdateUserProfileInput!) {
+  updateUserProfile(updateUserProfileInput: $input) {
+    userId,
+    username,
+    email,
+    firstName,
+    lastName
+  }
+}
+
+----
+
+{
+  "input": {
+    "username": "dafe52",
+    "firstName": "Alph",
+    "lastName": "Argsh",
+    "userId": "13M99QaYnCZ2AKkwDo4Y"
+  }
+}
+```
+
+
+
 
 ### Verify email
 
