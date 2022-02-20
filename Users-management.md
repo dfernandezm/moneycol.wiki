@@ -1,5 +1,7 @@
 ### Creation of users
 
+Requires login (see below)
+
 ```
 mutation signUp($userInput: SignUpUserInput!) {
   signUpWithEmail(userInput: $userInput) {
@@ -23,6 +25,8 @@ mutation signUp($userInput: SignUpUserInput!) {
 }
 ```
 ### Update profile
+
+Requires login (see below)
 
 ```
 mutation updateUserProfile($input: UpdateUserProfileInput!) {
