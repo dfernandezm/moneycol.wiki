@@ -1,3 +1,16 @@
+## GraphQL Queries and Mutations
+
+Using the playground, the full `query` or `mutation` can be input in the main box
+
+<img width="748" alt="Screenshot 2022-02-20 at 19 56 50" src="https://user-images.githubusercontent.com/5462605/154861741-be04d254-0b02-44f2-8ac4-153efe135f6a.png">
+
+If a `token` needs to be provided (any protected `query` or `mutation` after `login`):
+
+<img width="703" alt="Screenshot 2022-02-20 at 19 59 18" src="https://user-images.githubusercontent.com/5462605/154861936-5e513435-3d1e-4dd6-8aca-f9ed31703815.png">
+
+
+More info on using the GraphQL Playground [here](https://docs.wellline.com/wellline-recipes/timeline-service-graphql-api/using-the-graphql-playground-1)
+
 ### Creation of users
 
 Requires login (see below)
